@@ -1,0 +1,40 @@
+name: UNIVERSAL_LOG v8.11.3 S_reorg confirmatoire
+
+on:
+  workflow_dispatch:
+
+jobs:
+  s_reorg:
+    name: "s_reorg ${{ matrix.bench }}"
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        bench:
+          - H0_stationary_ar1
+          - H1_marginal_shift
+          - H2_dynamic_reorg_same_marginal
+          - H2a_exact_same_values_permuted
+          - H2b_same_marginal_iaaft
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install "numpy==1.26.4" "pandas==2.1.4" "scipy==1.11.4" "pyarrow==14.0.2"
+      - name: Run S_reorg bench
+        run: |
+          python run_s_reorg_v8113.py \
+            --bench "${{ matrix.bench }}" \
+            --n-seeds 200 --n-surrogates 199 --n-points 300 \
+            --master-seed 20261207 --window-len 60 --workers 4 \
+            --out "results/s_reorg/${{ matrix.bench }}"
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: "s-reorg-${{ matrix.bench }}"
+          path: "results/s_reorg/${{ matrix.bench }}"
+          retention-days: 90
