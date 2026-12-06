@@ -1,0 +1,121 @@
+name: UNIVERSAL_LOG v8.11.3 phase C et bras
+
+on:
+  workflow_dispatch:
+    inputs:
+      arm:
+        description: "Bras (protocole gelé PROTOCOLE_PHASE_C_v8.11.3.md)"
+        required: true
+        type: choice
+        options:
+          - phaseC
+          - size
+          - power
+      variant:
+        description: "Variante MaxT (lancer les deux séparément)"
+        required: true
+        type: choice
+        options:
+          - katz27
+          - agents28
+
+jobs:
+  phaseC:
+    name: "phaseC ${{ inputs.variant }} ${{ matrix.system }}"
+    if: inputs.arm == 'phaseC'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        system: [white_noise, ar1_085, ar2_osc, arma11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install "numpy==1.26.4" "pandas==2.1.4" "scipy==1.11.4" "pyarrow==14.0.2"
+      - name: Run phase C
+        run: |
+          python run_campaign_v8113.py \
+            --campaign phaseC_h0_v8.11.3 \
+            --variant "${{ inputs.variant }}" \
+            --systems "${{ matrix.system }}" \
+            --n-seeds 1000 --n-surrogates 199 --n-points 300 \
+            --master-seed 20261206 --workers 4 \
+            --out "results/phaseC/${{ inputs.variant }}/${{ matrix.system }}"
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: "phaseC-${{ inputs.variant }}-${{ matrix.system }}"
+          path: "results/phaseC/${{ inputs.variant }}/${{ matrix.system }}"
+          retention-days: 90
+
+  size:
+    name: "size ${{ inputs.variant }} ${{ matrix.system }} n=${{ matrix.n }}"
+    if: inputs.arm == 'size'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        system: [white_noise, ar1_085]
+        n: [100, 800]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install "numpy==1.26.4" "pandas==2.1.4" "scipy==1.11.4" "pyarrow==14.0.2"
+      - name: Run size arm
+        run: |
+          python run_campaign_v8113.py \
+            --campaign size_v8.11.3 \
+            --variant "${{ inputs.variant }}" \
+            --systems "${{ matrix.system }}" \
+            --n-seeds 50 --n-surrogates 199 --n-points "${{ matrix.n }}" \
+            --master-seed 20261206 --workers 4 \
+            --out "results/size/${{ inputs.variant }}/${{ matrix.system }}_n${{ matrix.n }}"
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: "size-${{ inputs.variant }}-${{ matrix.system }}-n${{ matrix.n }}"
+          path: "results/size/${{ inputs.variant }}/${{ matrix.system }}_n${{ matrix.n }}"
+          retention-days: 90
+
+  power:
+    name: "power ${{ inputs.variant }} ${{ matrix.system }}"
+    if: inputs.arm == 'power'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        system: [lorenz63, henon, garch11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install "numpy==1.26.4" "pandas==2.1.4" "scipy==1.11.4" "pyarrow==14.0.2"
+      - name: Run power arm
+        run: |
+          python run_campaign_v8113.py \
+            --campaign power_v8.11.3 \
+            --variant "${{ inputs.variant }}" \
+            --systems "${{ matrix.system }}" \
+            --n-seeds 50 --n-surrogates 199 --n-points 300 \
+            --master-seed 20261206 --workers 4 \
+            --out "results/power/${{ inputs.variant }}/${{ matrix.system }}"
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: "power-${{ inputs.variant }}-${{ matrix.system }}"
+          path: "results/power/${{ inputs.variant }}/${{ matrix.system }}"
+          retention-days: 90
