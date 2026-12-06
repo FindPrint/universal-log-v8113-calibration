@@ -18,6 +18,18 @@ Créé le 6 décembre 2026 pour ne pas mélanger ce travail au dépôt cancer
   katz27, tables, pilotes, provenance complète.
 - `phaseC/` — analyse indépendante recalculée depuis les checkpoints des
   22 artefacts (`analyse_phaseC.json`) et son script (`analyze_phaseC.py`).
+- `PROTOCOLE_S_REORG_v8.11.3.md` — protocole gelé de la campagne
+  confirmatoire S_reorg (5 bancs, 200 graines/banc, graine maîtresse
+  20261207, fenêtre 60, support commun primaire, alpha 0,03).
+- `RAPPORT_S_REORG_v8.11.3.md` — rapport S_reorg (6 décembre 2026) :
+  H0 6/200 et H1 4/200 atteints, puissance H2b 92/200 NON atteinte
+  (seuil gelé 100/200), H2 158/200 et H2a 19/200 descriptifs,
+  provenance complète.
+- `s_reorg/` — analyse indépendante recalculée depuis les checkpoints
+  des 5 artefacts (`analyse_sreorg.json`) et son script
+  (`analyze_sreorg.py`).
+- `run_s_reorg_v8113.py` — driver exact de la campagne S_reorg (SHA-256
+  `5851c34c70eb396a40dd2b3a91614796ed1e77f4dac868dbb6e7289cb2cae6ce`).
 - `UNIVERSAL_LOG_v8.11.3_agents_monolith.py` — monolithe gelé, jamais
   modifié ; hash vérifié par les drivers au chargement.
 - `run_phaseB_v8113.py` — driver exact de la phase B (SHA-256
