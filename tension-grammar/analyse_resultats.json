@@ -1,0 +1,744 @@
+{
+ "comptes": {
+  "ordre1": 6024,
+  "ordre2": 10080,
+  "ordre3": 1040,
+  "champion_signatures": 780,
+  "champion_ablations": 648
+ },
+ "m1_verdicts_full": {
+  "cancer_gbsg_grade12": {
+   "NULL_CONTRADICTED": 0.786,
+   "SATURATED": 0.179,
+   "DIVERGENT": 0.036
+  },
+  "cancer_gbsg_grade3": {
+   "NULL_CONTRADICTED": 0.804,
+   "SATURATED": 0.179,
+   "DIVERGENT": 0.018
+  },
+  "cancer_gbsg_hormon0": {
+   "NULL_CONTRADICTED": 0.839,
+   "SATURATED": 0.161
+  },
+  "cancer_gbsg_hormon1": {
+   "NULL_CONTRADICTED": 0.839,
+   "SATURATED": 0.143,
+   "TENSION_SPLIT": 0.018
+  },
+  "cancer_gbsg_meno0": {
+   "NULL_CONTRADICTED": 0.768,
+   "SATURATED": 0.179,
+   "DIVERGENT": 0.036,
+   "CRITICAL": 0.018
+  },
+  "cancer_gbsg_meno1": {
+   "NULL_CONTRADICTED": 0.839,
+   "SATURATED": 0.143,
+   "CRITICAL": 0.018
+  },
+  "cancer_gbsg_survival": {
+   "NULL_CONTRADICTED": 0.804,
+   "SATURATED": 0.143,
+   "CRITICAL": 0.036,
+   "DIVERGENT": 0.018
+  },
+  "cancer_nci60_genes": {
+   "NULL_CONTRADICTED": 0.893,
+   "SATURATED": 0.089,
+   "DIVERGENT": 0.018
+  },
+  "cancer_wdbc_benign": {
+   "NULL_CONTRADICTED": 0.821,
+   "SATURATED": 0.161,
+   "DIVERGENT": 0.018
+  },
+  "cancer_wdbc_malignant": {
+   "NULL_CONTRADICTED": 0.964,
+   "SATURATED": 0.036
+  },
+  "ising_classical_2d": {
+   "NULL_CONTRADICTED": 0.893,
+   "DIVERGENT": 0.071,
+   "SATURATED": 0.036
+  },
+  "ising_quantum_1d": {
+   "NULL_CONTRADICTED": 0.911,
+   "DIVERGENT": 0.089
+  }
+ },
+ "m1_verdicts_full_global": {
+  "NULL_CONTRADICTED": 0.847,
+  "SATURATED": 0.121,
+  "DIVERGENT": 0.025,
+  "CRITICAL": 0.006,
+  "TENSION_SPLIT": 0.001
+ },
+ "m1_ablation_ordre1": {
+  "n": 4032,
+  "taux_global": 0.1014,
+  "par_systeme": {
+   "cancer_gbsg_grade12": 0.0923,
+   "cancer_gbsg_grade3": 0.0804,
+   "cancer_gbsg_hormon0": 0.0476,
+   "cancer_gbsg_hormon1": 0.0774,
+   "cancer_gbsg_meno0": 0.1101,
+   "cancer_gbsg_meno1": 0.0744,
+   "cancer_gbsg_survival": 0.0625,
+   "cancer_nci60_genes": 0.122,
+   "cancer_wdbc_benign": 0.125,
+   "cancer_wdbc_malignant": 0.0982,
+   "ising_classical_2d": 0.1756,
+   "ising_quantum_1d": 0.1518
+  },
+  "retrait_peu_commun": 0.0999,
+  "retrait_commun": 0.1024,
+  "pivots_par_systeme": {
+   "cancer_gbsg_grade12": {
+    "er": 0.143,
+    "nodes": 0.119,
+    "rfstime": 0.119,
+    "age": 0.095,
+    "pgr": 0.095,
+    "log_pgr_er_ratio": 0.095,
+    "nodal_size_density": 0.048,
+    "size": 0.024
+   },
+   "cancer_gbsg_grade3": {
+    "nodal_size_density": 0.119,
+    "age": 0.095,
+    "log_pgr_er_ratio": 0.095,
+    "rfstime": 0.095,
+    "size": 0.071,
+    "nodes": 0.071,
+    "er": 0.048,
+    "pgr": 0.048
+   },
+   "cancer_gbsg_hormon0": {
+    "age": 0.119,
+    "er": 0.095,
+    "rfstime": 0.071,
+    "log_pgr_er_ratio": 0.048,
+    "nodal_size_density": 0.024,
+    "pgr": 0.024,
+    "nodes": 0.0,
+    "size": 0.0
+   },
+   "cancer_gbsg_hormon1": {
+    "log_pgr_er_ratio": 0.143,
+    "age": 0.119,
+    "nodes": 0.095,
+    "rfstime": 0.071,
+    "size": 0.071,
+    "nodal_size_density": 0.048,
+    "pgr": 0.048,
+    "er": 0.024
+   },
+   "cancer_gbsg_meno0": {
+    "log_pgr_er_ratio": 0.19,
+    "nodes": 0.143,
+    "pgr": 0.119,
+    "rfstime": 0.119,
+    "er": 0.095,
+    "size": 0.095,
+    "age": 0.071,
+    "nodal_size_density": 0.048
+   },
+   "cancer_gbsg_meno1": {
+    "log_pgr_er_ratio": 0.119,
+    "rfstime": 0.095,
+    "pgr": 0.095,
+    "nodes": 0.095,
+    "size": 0.071,
+    "age": 0.048,
+    "er": 0.048,
+    "nodal_size_density": 0.024
+   },
+   "cancer_gbsg_survival": {
+    "log_pgr_er_ratio": 0.095,
+    "nodes": 0.095,
+    "pgr": 0.071,
+    "er": 0.071,
+    "rfstime": 0.048,
+    "age": 0.048,
+    "size": 0.048,
+    "nodal_size_density": 0.024
+   },
+   "cancer_nci60_genes": {
+    "pc2_expr": 0.262,
+    "expr_kurtosis": 0.19,
+    "expr_shannon_entropy": 0.143,
+    "expr_skewness": 0.095,
+    "pc1_expr": 0.095,
+    "pc5_expr": 0.095,
+    "pc4_expr": 0.071,
+    "pc3_expr": 0.024
+   },
+   "cancer_wdbc_benign": {
+    "mean_compactness": 0.19,
+    "mean_concavity": 0.167,
+    "mean_fractal_dim": 0.167,
+    "mean_radius": 0.167,
+    "mean_smoothness": 0.095,
+    "mean_texture": 0.095,
+    "worst_fractal_dim": 0.071,
+    "symmetry_se": 0.048
+   },
+   "cancer_wdbc_malignant": {
+    "mean_fractal_dim": 0.19,
+    "mean_radius": 0.143,
+    "mean_compactness": 0.119,
+    "mean_concavity": 0.095,
+    "mean_smoothness": 0.071,
+    "worst_fractal_dim": 0.071,
+    "mean_texture": 0.048,
+    "symmetry_se": 0.048
+   },
+   "ising_classical_2d": {
+    "magnetization": 0.286,
+    "cluster_size_entropy": 0.262,
+    "specific_heat": 0.262,
+    "susceptibility": 0.214,
+    "binder_cumulant": 0.143,
+    "temperature": 0.143,
+    "energy": 0.048,
+    "domain_wall_density": 0.048
+   },
+   "ising_quantum_1d": {
+    "fidelity_susceptibility": 0.214,
+    "ground_energy": 0.19,
+    "entanglement_entropy": 0.167,
+    "transverse_mag": 0.167,
+    "transverse_field": 0.143,
+    "schmidt_gap": 0.119,
+    "zz_corr_nn": 0.119,
+    "energy_gap": 0.095
+   }
+  }
+ },
+ "m1_ajout_peu_commun": {
+  "n": 720,
+  "taux_global": 0.1375,
+  "par_systeme": {
+   "cancer_gbsg_grade12": 0.1,
+   "cancer_gbsg_grade3": 0.0667,
+   "cancer_gbsg_hormon0": 0.05,
+   "cancer_gbsg_hormon1": 0.05,
+   "cancer_gbsg_meno0": 0.0333,
+   "cancer_gbsg_meno1": 0.0167,
+   "cancer_gbsg_survival": 0.1,
+   "cancer_nci60_genes": 0.15,
+   "cancer_wdbc_benign": 0.0667,
+   "cancer_wdbc_malignant": 0.2333,
+   "ising_classical_2d": 0.3333,
+   "ising_quantum_1d": 0.45
+  },
+  "par_flux": {
+   "cancer_gbsg_grade12|log_pgr_er_ratio": 0.1,
+   "cancer_gbsg_grade12|nodal_size_density": 0.1,
+   "cancer_gbsg_grade12|pgr": 0.1,
+   "cancer_gbsg_grade3|log_pgr_er_ratio": 0.05,
+   "cancer_gbsg_grade3|nodal_size_density": 0.05,
+   "cancer_gbsg_grade3|pgr": 0.1,
+   "cancer_gbsg_hormon0|log_pgr_er_ratio": 0.05,
+   "cancer_gbsg_hormon0|nodal_size_density": 0.05,
+   "cancer_gbsg_hormon0|pgr": 0.05,
+   "cancer_gbsg_hormon1|log_pgr_er_ratio": 0.1,
+   "cancer_gbsg_hormon1|nodal_size_density": 0.05,
+   "cancer_gbsg_hormon1|pgr": 0.0,
+   "cancer_gbsg_meno0|log_pgr_er_ratio": 0.1,
+   "cancer_gbsg_meno0|nodal_size_density": 0.0,
+   "cancer_gbsg_meno0|pgr": 0.0,
+   "cancer_gbsg_meno1|log_pgr_er_ratio": 0.05,
+   "cancer_gbsg_meno1|nodal_size_density": 0.0,
+   "cancer_gbsg_meno1|pgr": 0.0,
+   "cancer_gbsg_survival|log_pgr_er_ratio": 0.15,
+   "cancer_gbsg_survival|nodal_size_density": 0.1,
+   "cancer_gbsg_survival|pgr": 0.05,
+   "cancer_nci60_genes|expr_kurtosis": 0.15,
+   "cancer_nci60_genes|expr_shannon_entropy": 0.15,
+   "cancer_nci60_genes|expr_skewness": 0.15,
+   "cancer_wdbc_benign|mean_fractal_dim": 0.05,
+   "cancer_wdbc_benign|symmetry_se": 0.05,
+   "cancer_wdbc_benign|worst_fractal_dim": 0.1,
+   "cancer_wdbc_malignant|mean_fractal_dim": 0.35,
+   "cancer_wdbc_malignant|symmetry_se": 0.05,
+   "cancer_wdbc_malignant|worst_fractal_dim": 0.3,
+   "ising_classical_2d|binder_cumulant": 0.4,
+   "ising_classical_2d|cluster_size_entropy": 0.35,
+   "ising_classical_2d|domain_wall_density": 0.25,
+   "ising_quantum_1d|entanglement_entropy": 0.3,
+   "ising_quantum_1d|fidelity_susceptibility": 0.4,
+   "ising_quantum_1d|schmidt_gap": 0.65
+  }
+ },
+ "m1_ordre2": {
+  "n": 10080,
+  "taux_changement_paire": 0.1524,
+  "par_categorie": {
+   "common+common": 0.1544,
+   "common+uncommon": 0.1515,
+   "uncommon+uncommon": 0.15
+  },
+  "interactions": {
+   "INVARIANT": 0.7791,
+   "DOMINANT_OR_SHARED_FLIP": 0.0929,
+   "CANCELLATION": 0.0686,
+   "PURE_SYNERGY": 0.0531,
+   "NOVEL_VERDICT_SWITCH": 0.0064
+  },
+  "par_systeme": {
+   "cancer_gbsg_grade12": 0.1286,
+   "cancer_gbsg_grade3": 0.1071,
+   "cancer_gbsg_hormon0": 0.0833,
+   "cancer_gbsg_hormon1": 0.106,
+   "cancer_gbsg_meno0": 0.1381,
+   "cancer_gbsg_meno1": 0.1107,
+   "cancer_gbsg_survival": 0.1012,
+   "cancer_nci60_genes": 0.1226,
+   "cancer_wdbc_benign": 0.1762,
+   "cancer_wdbc_malignant": 0.1524,
+   "ising_classical_2d": 0.2821,
+   "ising_quantum_1d": 0.3202
+  }
+ },
+ "m1_ordre3": {
+  "n": 1040,
+  "taux_changement_triplet": 0.3038,
+  "interactions": {
+   "INVARIANT": 0.4625,
+   "PAIR_OR_SINGLE_CARRIED": 0.2394,
+   "TRIPLET_CANCELLATION": 0.2337,
+   "PURE_3RD_ORDER_SYNERGY": 0.0413,
+   "NOVEL_3RD_ORDER_VERDICT": 0.0231
+  },
+  "par_systeme": {
+   "cancer_gbsg_survival": 0.1481,
+   "ising_quantum_1d": 0.4596
+  }
+ },
+ "m1_structure_par_controle": {
+  "cancer_gbsg_grade12": {
+   "age": 0.0,
+   "er": 0.286,
+   "log_pgr_er_ratio": 0.286,
+   "nodal_size_density": 0.286,
+   "nodes": 0.286,
+   "pgr": 0.429,
+   "rfstime": 0.0,
+   "size": 0.143
+  },
+  "cancer_gbsg_grade3": {
+   "age": 0.143,
+   "er": 0.286,
+   "log_pgr_er_ratio": 0.429,
+   "nodal_size_density": 0.143,
+   "nodes": 0.143,
+   "pgr": 0.143,
+   "rfstime": 0.0,
+   "size": 0.286
+  },
+  "cancer_gbsg_hormon0": {
+   "age": 0.0,
+   "er": 0.286,
+   "log_pgr_er_ratio": 0.143,
+   "nodal_size_density": 0.143,
+   "nodes": 0.143,
+   "pgr": 0.286,
+   "rfstime": 0.0,
+   "size": 0.286
+  },
+  "cancer_gbsg_hormon1": {
+   "age": 0.0,
+   "er": 0.143,
+   "log_pgr_er_ratio": 0.286,
+   "nodal_size_density": 0.143,
+   "nodes": 0.286,
+   "pgr": 0.0,
+   "rfstime": 0.143,
+   "size": 0.286
+  },
+  "cancer_gbsg_meno0": {
+   "age": 0.143,
+   "er": 0.286,
+   "log_pgr_er_ratio": 0.286,
+   "nodal_size_density": 0.429,
+   "nodes": 0.286,
+   "pgr": 0.286,
+   "rfstime": 0.0,
+   "size": 0.143
+  },
+  "cancer_gbsg_meno1": {
+   "age": 0.0,
+   "er": 0.143,
+   "log_pgr_er_ratio": 0.143,
+   "nodal_size_density": 0.286,
+   "nodes": 0.143,
+   "pgr": 0.286,
+   "rfstime": 0.0,
+   "size": 0.286
+  },
+  "cancer_gbsg_survival": {
+   "age": 0.0,
+   "er": 0.286,
+   "log_pgr_er_ratio": 0.286,
+   "nodal_size_density": 0.286,
+   "nodes": 0.143,
+   "pgr": 0.286,
+   "rfstime": 0.0,
+   "size": 0.286
+  },
+  "cancer_nci60_genes": {
+   "expr_kurtosis": 0.0,
+   "expr_shannon_entropy": 0.143,
+   "expr_skewness": 0.0,
+   "pc1_expr": 0.286,
+   "pc2_expr": 0.0,
+   "pc3_expr": 0.143,
+   "pc4_expr": 0.143,
+   "pc5_expr": 0.143
+  },
+  "cancer_wdbc_benign": {
+   "mean_compactness": 0.286,
+   "mean_concavity": 0.143,
+   "mean_fractal_dim": 0.429,
+   "mean_radius": 0.143,
+   "mean_smoothness": 0.286,
+   "mean_texture": 0.0,
+   "symmetry_se": 0.143,
+   "worst_fractal_dim": 0.0
+  },
+  "cancer_wdbc_malignant": {
+   "mean_compactness": 0.0,
+   "mean_concavity": 0.143,
+   "mean_fractal_dim": 0.0,
+   "mean_radius": 0.0,
+   "mean_smoothness": 0.0,
+   "mean_texture": 0.0,
+   "symmetry_se": 0.0,
+   "worst_fractal_dim": 0.143
+  },
+  "ising_classical_2d": {
+   "binder_cumulant": 0.143,
+   "cluster_size_entropy": 0.143,
+   "domain_wall_density": 0.0,
+   "energy": 0.0,
+   "magnetization": 0.143,
+   "specific_heat": 0.0,
+   "susceptibility": 0.286,
+   "temperature": 0.143
+  },
+  "ising_quantum_1d": {
+   "energy_gap": 0.0,
+   "entanglement_entropy": 0.0,
+   "fidelity_susceptibility": 0.143,
+   "ground_energy": 0.143,
+   "schmidt_gap": 0.143,
+   "transverse_field": 0.143,
+   "transverse_mag": 0.0,
+   "zz_corr_nn": 0.143
+  }
+ },
+ "m1_structure_par_cible": {
+  "cancer_gbsg_grade12": {
+   "age": 0.0,
+   "er": 0.286,
+   "log_pgr_er_ratio": 0.286,
+   "nodal_size_density": 0.286,
+   "nodes": 0.286,
+   "pgr": 0.143,
+   "rfstime": 0.286,
+   "size": 0.143
+  },
+  "cancer_gbsg_grade3": {
+   "age": 0.143,
+   "er": 0.286,
+   "log_pgr_er_ratio": 0.0,
+   "nodal_size_density": 0.286,
+   "nodes": 0.286,
+   "pgr": 0.286,
+   "rfstime": 0.286,
+   "size": 0.0
+  },
+  "cancer_gbsg_hormon0": {
+   "age": 0.0,
+   "er": 0.286,
+   "log_pgr_er_ratio": 0.286,
+   "nodal_size_density": 0.286,
+   "nodes": 0.286,
+   "pgr": 0.143,
+   "rfstime": 0.0,
+   "size": 0.0
+  },
+  "cancer_gbsg_hormon1": {
+   "age": 0.0,
+   "er": 0.143,
+   "log_pgr_er_ratio": 0.0,
+   "nodal_size_density": 0.286,
+   "nodes": 0.286,
+   "pgr": 0.429,
+   "rfstime": 0.0,
+   "size": 0.143
+  },
+  "cancer_gbsg_meno0": {
+   "age": 0.143,
+   "er": 0.429,
+   "log_pgr_er_ratio": 0.286,
+   "nodal_size_density": 0.286,
+   "nodes": 0.143,
+   "pgr": 0.429,
+   "rfstime": 0.0,
+   "size": 0.143
+  },
+  "cancer_gbsg_meno1": {
+   "age": 0.0,
+   "er": 0.143,
+   "log_pgr_er_ratio": 0.143,
+   "nodal_size_density": 0.429,
+   "nodes": 0.286,
+   "pgr": 0.143,
+   "rfstime": 0.0,
+   "size": 0.143
+  },
+  "cancer_gbsg_survival": {
+   "age": 0.0,
+   "er": 0.286,
+   "log_pgr_er_ratio": 0.286,
+   "nodal_size_density": 0.286,
+   "nodes": 0.286,
+   "pgr": 0.286,
+   "rfstime": 0.0,
+   "size": 0.143
+  },
+  "cancer_nci60_genes": {
+   "expr_kurtosis": 0.143,
+   "expr_shannon_entropy": 0.0,
+   "expr_skewness": 0.429,
+   "pc1_expr": 0.0,
+   "pc2_expr": 0.0,
+   "pc3_expr": 0.0,
+   "pc4_expr": 0.143,
+   "pc5_expr": 0.143
+  },
+  "cancer_wdbc_benign": {
+   "mean_compactness": 0.429,
+   "mean_concavity": 0.143,
+   "mean_fractal_dim": 0.143,
+   "mean_radius": 0.286,
+   "mean_smoothness": 0.286,
+   "mean_texture": 0.0,
+   "symmetry_se": 0.0,
+   "worst_fractal_dim": 0.143
+  },
+  "cancer_wdbc_malignant": {
+   "mean_compactness": 0.0,
+   "mean_concavity": 0.0,
+   "mean_fractal_dim": 0.0,
+   "mean_radius": 0.0,
+   "mean_smoothness": 0.143,
+   "mean_texture": 0.0,
+   "symmetry_se": 0.143,
+   "worst_fractal_dim": 0.0
+  },
+  "ising_classical_2d": {
+   "binder_cumulant": 0.143,
+   "cluster_size_entropy": 0.0,
+   "domain_wall_density": 0.143,
+   "energy": 0.143,
+   "magnetization": 0.143,
+   "specific_heat": 0.0,
+   "susceptibility": 0.143,
+   "temperature": 0.143
+  },
+  "ising_quantum_1d": {
+   "energy_gap": 0.429,
+   "entanglement_entropy": 0.0,
+   "fidelity_susceptibility": 0.143,
+   "ground_energy": 0.0,
+   "schmidt_gap": 0.143,
+   "transverse_field": 0.0,
+   "transverse_mag": 0.0,
+   "zz_corr_nn": 0.0
+  }
+ },
+ "m2_verdicts_full": {
+  "cancer_gbsg_grade12|BASE": {
+   "LINEAR_OR_STOCHASTIC_NULL": 3,
+   "DIM_ANOMALY_VS_SURROGATE": 1
+  },
+  "cancer_gbsg_grade12|FULL": {
+   "LINEAR_OR_STOCHASTIC_NULL": 7
+  },
+  "cancer_gbsg_grade3|BASE": {
+   "LINEAR_OR_STOCHASTIC_NULL": 4
+  },
+  "cancer_gbsg_grade3|FULL": {
+   "LINEAR_OR_STOCHASTIC_NULL": 6,
+   "NONLINEAR_STRUCTURE": 1
+  },
+  "cancer_gbsg_hormon0|BASE": {
+   "LINEAR_OR_STOCHASTIC_NULL": 4
+  },
+  "cancer_gbsg_hormon0|FULL": {
+   "LINEAR_OR_STOCHASTIC_NULL": 7
+  },
+  "cancer_gbsg_hormon1|BASE": {
+   "LINEAR_OR_STOCHASTIC_NULL": 4
+  },
+  "cancer_gbsg_hormon1|FULL": {
+   "LINEAR_OR_STOCHASTIC_NULL": 6,
+   "DIM_ANOMALY_VS_SURROGATE": 1
+  },
+  "cancer_gbsg_meno0|BASE": {
+   "LINEAR_OR_STOCHASTIC_NULL": 4
+  },
+  "cancer_gbsg_meno0|FULL": {
+   "LINEAR_OR_STOCHASTIC_NULL": 7
+  },
+  "cancer_gbsg_meno1|BASE": {
+   "LINEAR_OR_STOCHASTIC_NULL": 4
+  },
+  "cancer_gbsg_meno1|FULL": {
+   "LINEAR_OR_STOCHASTIC_NULL": 7
+  },
+  "cancer_gbsg_survival|BASE": {
+   "LINEAR_OR_STOCHASTIC_NULL": 4
+  },
+  "cancer_gbsg_survival|FULL": {
+   "LINEAR_OR_STOCHASTIC_NULL": 6,
+   "DIM_ANOMALY_VS_SURROGATE": 1
+  },
+  "cancer_nci60_genes|BASE": {
+   "LINEAR_OR_STOCHASTIC_NULL": 3,
+   "DIM_ANOMALY_VS_SURROGATE": 1
+  },
+  "cancer_nci60_genes|FULL": {
+   "LINEAR_OR_STOCHASTIC_NULL": 6,
+   "DIM_ANOMALY_VS_SURROGATE": 1
+  },
+  "cancer_wdbc_benign|BASE": {
+   "LINEAR_OR_STOCHASTIC_NULL": 4
+  },
+  "cancer_wdbc_benign|FULL": {
+   "LINEAR_OR_STOCHASTIC_NULL": 7
+  },
+  "cancer_wdbc_malignant|BASE": {
+   "LINEAR_OR_STOCHASTIC_NULL": 4
+  },
+  "cancer_wdbc_malignant|FULL": {
+   "LINEAR_OR_STOCHASTIC_NULL": 7
+  },
+  "ising_classical_2d|BASE": {
+   "LINEAR_OR_STOCHASTIC_NULL": 3,
+   "NONLINEAR_STRUCTURE": 1
+  },
+  "ising_classical_2d|FULL": {
+   "LINEAR_OR_STOCHASTIC_NULL": 7
+  },
+  "ising_quantum_1d|BASE": {
+   "NONLINEAR_STRUCTURE": 4
+  },
+  "ising_quantum_1d|FULL": {
+   "NONLINEAR_STRUCTURE": 7
+  }
+ },
+ "m2_ablation": {
+  "n": 648,
+  "taux_global": 0.0802,
+  "par_systeme": {
+   "cancer_gbsg_grade12": 0.0926,
+   "cancer_gbsg_grade3": 0.0556,
+   "cancer_gbsg_hormon0": 0.0741,
+   "cancer_gbsg_hormon1": 0.1852,
+   "cancer_gbsg_meno0": 0.037,
+   "cancer_gbsg_meno1": 0.0185,
+   "cancer_gbsg_survival": 0.1296,
+   "cancer_nci60_genes": 0.1296,
+   "cancer_wdbc_benign": 0.0185,
+   "cancer_wdbc_malignant": 0.037,
+   "ising_classical_2d": 0.1852,
+   "ising_quantum_1d": 0.0
+  },
+  "par_config": {
+   "BASE": 0.1111,
+   "FULL": 0.0714
+  },
+  "pivots": {
+   "cancer_gbsg_hormon1|nodes": 0.333,
+   "cancer_gbsg_hormon0|pgr": 0.333,
+   "ising_classical_2d|specific_heat": 0.333,
+   "ising_classical_2d|magnetization": 0.333,
+   "cancer_wdbc_malignant|mean_compactness": 0.222,
+   "cancer_gbsg_hormon1|size": 0.222,
+   "ising_classical_2d|susceptibility": 0.222,
+   "cancer_gbsg_grade12|age": 0.222,
+   "cancer_gbsg_hormon1|age": 0.222,
+   "cancer_nci60_genes|pc2_expr": 0.222,
+   "cancer_gbsg_survival|nodes": 0.222,
+   "ising_classical_2d|binder_cumulant": 0.167,
+   "cancer_gbsg_grade3|pgr": 0.167,
+   "cancer_wdbc_benign|mean_fractal_dim": 0.167,
+   "cancer_gbsg_grade12|log_pgr_er_ratio": 0.167
+  }
+ },
+ "m2_katz27_vs_agents28": {
+  "n": 780,
+  "part_katz_pilote_agents28": 0.1167,
+  "pilotes_agents28_top": {
+   "Katz": 91,
+   "PermutationEntropy": 63,
+   "PCA_Participation": 50,
+   "Hurst": 46,
+   "Sevcik": 41,
+   "Danco": 40,
+   "CorrelationD2": 37,
+   "GrassbergerProcaccia": 32
+  },
+  "pilotes_katz27_top": {
+   "PermutationEntropy": 66,
+   "Sevcik": 57,
+   "Hurst": 53,
+   "PCA_Participation": 53,
+   "Danco": 41,
+   "CorrelationD2": 41,
+   "Higuchi": 38,
+   "InformationD1": 36
+  },
+  "p_moyen_agents28": 0.3925,
+  "p_moyen_katz27": 0.4056,
+  "significatifs_agents28": 106,
+  "significatifs_katz27": 97,
+  "perdus_en_katz27": 12,
+  "gagnes_en_katz27": 3,
+  "par_systeme_perdus": {
+   "cancer_gbsg_hormon1": 2,
+   "cancer_gbsg_meno1": 3,
+   "cancer_wdbc_benign": 1,
+   "cancer_wdbc_malignant": 5,
+   "ising_quantum_1d": 1
+  },
+  "retention_min": 0.727
+ },
+ "m2_base_vs_full": {
+  "n_cibles_communes": 48,
+  "accord_verdict": 0.875
+ },
+ "concordance_m1_m2": {
+  "n_cibles": 84,
+  "accord_majoritaire": 0.869,
+  "par_systeme": {
+   "cancer_gbsg_grade12": 1.0,
+   "cancer_gbsg_grade3": 0.857,
+   "cancer_gbsg_hormon0": 1.0,
+   "cancer_gbsg_hormon1": 0.857,
+   "cancer_gbsg_meno0": 1.0,
+   "cancer_gbsg_meno1": 1.0,
+   "cancer_gbsg_survival": 0.857,
+   "cancer_nci60_genes": 0.857,
+   "cancer_wdbc_benign": 1.0,
+   "cancer_wdbc_malignant": 1.0,
+   "ising_classical_2d": 1.0,
+   "ising_quantum_1d": 0.0
+  }
+ }
+}
