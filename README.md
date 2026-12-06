@@ -13,6 +13,11 @@ Créé le 6 décembre 2026 pour ne pas mélanger ce travail au dépôt cancer
   confirmatoire (1 000 graines, graine maîtresse neuve 20261206, critère
   Wilson ≤ 0,045 à α = 0,03 par système sous katz27) et des bras taille
   (n ∈ {100, 800}) et puissance (lorenz63, henon, garch11).
+- `RAPPORT_PHASE_C_v8.11.3.md` — rapport de la phase C et des bras
+  (6 décembre 2026) : critère gelé atteint sur les 4 systèmes H₀ sous
+  katz27, tables, pilotes, provenance complète.
+- `phaseC/` — analyse indépendante recalculée depuis les checkpoints des
+  22 artefacts (`analyse_phaseC.json`) et son script (`analyze_phaseC.py`).
 - `UNIVERSAL_LOG_v8.11.3_agents_monolith.py` — monolithe gelé, jamais
   modifié ; hash vérifié par les drivers au chargement.
 - `run_phaseB_v8113.py` — driver exact de la phase B (SHA-256
