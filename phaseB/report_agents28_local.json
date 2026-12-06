@@ -1,0 +1,745 @@
+{
+  "campaign": "phaseB_h0_v8.11.3",
+  "variant": "agents28",
+  "systems": [
+    "white_noise",
+    "ar1_085",
+    "ar2_osc",
+    "arma11"
+  ],
+  "n_seeds": 200,
+  "n_surrogates": 199,
+  "n_points": 300,
+  "master_seed": 42,
+  "profile": "full_scientific",
+  "monolith_sha256": "67cf9b4d17271b11cda32de00a67a9b975657a82f1ea22faf17b2197c77cacda",
+  "driver_sha256": "e36be4a1ef9fb84ec1bf3291817b320b22f90bf85fb2576e40c3bfef32ccdebc",
+  "code_sha256": "67cf9b4d17271b11cda32de00a67a9b975657a82f1ea22faf17b2197c77cacda",
+  "env_fingerprint": "py=3.12.3|np=1.26.4|pd=2.1.4|sp=1.11.4",
+  "n_resumed_from_checkpoint": 800,
+  "n_retried_from_checkpoint": 0,
+  "elapsed_seconds": 34.87,
+  "export_status": "parquet_engine_unavailable",
+  "export_format": "csv",
+  "summary": {
+    "white_noise": {
+      "0.01": {
+        "n_seeds_requested": 200,
+        "n_seeds_valid": 200,
+        "n_seeds_failed": 0,
+        "n_alpha_admissible": 200,
+        "alpha_admissible_fraction": 1.0,
+        "n_rejected": 1,
+        "n_rejected_admissible": 1,
+        "empirical_rejection_rate": 0.005,
+        "R_conditional": 0.005,
+        "R_admissible": 0.005,
+        "R_global": 0.005,
+        "R_failure": 0.0,
+        "protocol_failure_rate": 0.0,
+        "nominal_alpha": 0.01,
+        "wilson_95_lower": 0.0008831459893662054,
+        "wilson_95_upper": 0.02777439986977148,
+        "wilson_95_R_conditional": [
+          0.0008831459893662054,
+          0.02777439986977148
+        ],
+        "wilson_95_R_admissible": [
+          0.0008831459893662054,
+          0.02777439986977148
+        ],
+        "wilson_95_R_global": [
+          0.0008831459893662054,
+          0.02777439986977148
+        ],
+        "wilson_95_R_failure": [
+          0.0,
+          0.018846005918320894
+        ]
+      },
+      "0.03": {
+        "n_seeds_requested": 200,
+        "n_seeds_valid": 200,
+        "n_seeds_failed": 0,
+        "n_alpha_admissible": 200,
+        "alpha_admissible_fraction": 1.0,
+        "n_rejected": 6,
+        "n_rejected_admissible": 6,
+        "empirical_rejection_rate": 0.03,
+        "R_conditional": 0.03,
+        "R_admissible": 0.03,
+        "R_global": 0.03,
+        "R_failure": 0.0,
+        "protocol_failure_rate": 0.0,
+        "nominal_alpha": 0.03,
+        "wilson_95_lower": 0.01382012583074833,
+        "wilson_95_upper": 0.06389511973247332,
+        "wilson_95_R_conditional": [
+          0.01382012583074833,
+          0.06389511973247332
+        ],
+        "wilson_95_R_admissible": [
+          0.01382012583074833,
+          0.06389511973247332
+        ],
+        "wilson_95_R_global": [
+          0.01382012583074833,
+          0.06389511973247332
+        ],
+        "wilson_95_R_failure": [
+          0.0,
+          0.018846005918320894
+        ]
+      },
+      "0.05": {
+        "n_seeds_requested": 200,
+        "n_seeds_valid": 200,
+        "n_seeds_failed": 0,
+        "n_alpha_admissible": 200,
+        "alpha_admissible_fraction": 1.0,
+        "n_rejected": 8,
+        "n_rejected_admissible": 8,
+        "empirical_rejection_rate": 0.04,
+        "R_conditional": 0.04,
+        "R_admissible": 0.04,
+        "R_global": 0.04,
+        "R_failure": 0.0,
+        "protocol_failure_rate": 0.0,
+        "nominal_alpha": 0.05,
+        "wilson_95_lower": 0.02040538715065641,
+        "wilson_95_upper": 0.07693293829419882,
+        "wilson_95_R_conditional": [
+          0.02040538715065641,
+          0.07693293829419882
+        ],
+        "wilson_95_R_admissible": [
+          0.02040538715065641,
+          0.07693293829419882
+        ],
+        "wilson_95_R_global": [
+          0.02040538715065641,
+          0.07693293829419882
+        ],
+        "wilson_95_R_failure": [
+          0.0,
+          0.018846005918320894
+        ]
+      }
+    },
+    "ar1_085": {
+      "0.01": {
+        "n_seeds_requested": 200,
+        "n_seeds_valid": 200,
+        "n_seeds_failed": 0,
+        "n_alpha_admissible": 200,
+        "alpha_admissible_fraction": 1.0,
+        "n_rejected": 16,
+        "n_rejected_admissible": 16,
+        "empirical_rejection_rate": 0.08,
+        "R_conditional": 0.08,
+        "R_admissible": 0.08,
+        "R_global": 0.08,
+        "R_failure": 0.0,
+        "protocol_failure_rate": 0.0,
+        "nominal_alpha": 0.01,
+        "wilson_95_lower": 0.04984015517626642,
+        "wilson_95_upper": 0.12599048979512317,
+        "wilson_95_R_conditional": [
+          0.04984015517626642,
+          0.12599048979512317
+        ],
+        "wilson_95_R_admissible": [
+          0.04984015517626642,
+          0.12599048979512317
+        ],
+        "wilson_95_R_global": [
+          0.04984015517626642,
+          0.12599048979512317
+        ],
+        "wilson_95_R_failure": [
+          0.0,
+          0.018846005918320894
+        ]
+      },
+      "0.03": {
+        "n_seeds_requested": 200,
+        "n_seeds_valid": 200,
+        "n_seeds_failed": 0,
+        "n_alpha_admissible": 200,
+        "alpha_admissible_fraction": 1.0,
+        "n_rejected": 18,
+        "n_rejected_admissible": 18,
+        "empirical_rejection_rate": 0.09,
+        "R_conditional": 0.09,
+        "R_admissible": 0.09,
+        "R_global": 0.09,
+        "R_failure": 0.0,
+        "protocol_failure_rate": 0.0,
+        "nominal_alpha": 0.03,
+        "wilson_95_lower": 0.05768697871453362,
+        "wilson_95_upper": 0.13776674613848952,
+        "wilson_95_R_conditional": [
+          0.05768697871453362,
+          0.13776674613848952
+        ],
+        "wilson_95_R_admissible": [
+          0.05768697871453362,
+          0.13776674613848952
+        ],
+        "wilson_95_R_global": [
+          0.05768697871453362,
+          0.13776674613848952
+        ],
+        "wilson_95_R_failure": [
+          0.0,
+          0.018846005918320894
+        ]
+      },
+      "0.05": {
+        "n_seeds_requested": 200,
+        "n_seeds_valid": 200,
+        "n_seeds_failed": 0,
+        "n_alpha_admissible": 200,
+        "alpha_admissible_fraction": 1.0,
+        "n_rejected": 25,
+        "n_rejected_admissible": 25,
+        "empirical_rejection_rate": 0.125,
+        "R_conditional": 0.125,
+        "R_admissible": 0.125,
+        "R_global": 0.125,
+        "R_failure": 0.0,
+        "protocol_failure_rate": 0.0,
+        "nominal_alpha": 0.05,
+        "wilson_95_lower": 0.0861191515921568,
+        "wilson_95_upper": 0.1780153528465839,
+        "wilson_95_R_conditional": [
+          0.0861191515921568,
+          0.1780153528465839
+        ],
+        "wilson_95_R_admissible": [
+          0.0861191515921568,
+          0.1780153528465839
+        ],
+        "wilson_95_R_global": [
+          0.0861191515921568,
+          0.1780153528465839
+        ],
+        "wilson_95_R_failure": [
+          0.0,
+          0.018846005918320894
+        ]
+      }
+    },
+    "ar2_osc": {
+      "0.01": {
+        "n_seeds_requested": 200,
+        "n_seeds_valid": 200,
+        "n_seeds_failed": 0,
+        "n_alpha_admissible": 200,
+        "alpha_admissible_fraction": 1.0,
+        "n_rejected": 13,
+        "n_rejected_admissible": 13,
+        "empirical_rejection_rate": 0.065,
+        "R_conditional": 0.065,
+        "R_admissible": 0.065,
+        "R_global": 0.065,
+        "R_failure": 0.0,
+        "protocol_failure_rate": 0.0,
+        "nominal_alpha": 0.01,
+        "wilson_95_lower": 0.03837598764975976,
+        "wilson_95_upper": 0.10802003749917945,
+        "wilson_95_R_conditional": [
+          0.03837598764975976,
+          0.10802003749917945
+        ],
+        "wilson_95_R_admissible": [
+          0.03837598764975976,
+          0.10802003749917945
+        ],
+        "wilson_95_R_global": [
+          0.03837598764975976,
+          0.10802003749917945
+        ],
+        "wilson_95_R_failure": [
+          0.0,
+          0.018846005918320894
+        ]
+      },
+      "0.03": {
+        "n_seeds_requested": 200,
+        "n_seeds_valid": 200,
+        "n_seeds_failed": 0,
+        "n_alpha_admissible": 200,
+        "alpha_admissible_fraction": 1.0,
+        "n_rejected": 21,
+        "n_rejected_admissible": 21,
+        "empirical_rejection_rate": 0.105,
+        "R_conditional": 0.105,
+        "R_admissible": 0.105,
+        "R_global": 0.105,
+        "R_failure": 0.0,
+        "protocol_failure_rate": 0.0,
+        "nominal_alpha": 0.03,
+        "wilson_95_lower": 0.0697069624619373,
+        "wilson_95_upper": 0.15518138221353622,
+        "wilson_95_R_conditional": [
+          0.0697069624619373,
+          0.15518138221353622
+        ],
+        "wilson_95_R_admissible": [
+          0.0697069624619373,
+          0.15518138221353622
+        ],
+        "wilson_95_R_global": [
+          0.0697069624619373,
+          0.15518138221353622
+        ],
+        "wilson_95_R_failure": [
+          0.0,
+          0.018846005918320894
+        ]
+      },
+      "0.05": {
+        "n_seeds_requested": 200,
+        "n_seeds_valid": 200,
+        "n_seeds_failed": 0,
+        "n_alpha_admissible": 200,
+        "alpha_admissible_fraction": 1.0,
+        "n_rejected": 28,
+        "n_rejected_admissible": 28,
+        "empirical_rejection_rate": 0.14,
+        "R_conditional": 0.14,
+        "R_admissible": 0.14,
+        "R_global": 0.14,
+        "R_failure": 0.0,
+        "protocol_failure_rate": 0.0,
+        "nominal_alpha": 0.05,
+        "wilson_95_lower": 0.09866918625271481,
+        "wilson_95_upper": 0.19489993800847627,
+        "wilson_95_R_conditional": [
+          0.09866918625271481,
+          0.19489993800847627
+        ],
+        "wilson_95_R_admissible": [
+          0.09866918625271481,
+          0.19489993800847627
+        ],
+        "wilson_95_R_global": [
+          0.09866918625271481,
+          0.19489993800847627
+        ],
+        "wilson_95_R_failure": [
+          0.0,
+          0.018846005918320894
+        ]
+      }
+    },
+    "arma11": {
+      "0.01": {
+        "n_seeds_requested": 200,
+        "n_seeds_valid": 200,
+        "n_seeds_failed": 0,
+        "n_alpha_admissible": 200,
+        "alpha_admissible_fraction": 1.0,
+        "n_rejected": 1,
+        "n_rejected_admissible": 1,
+        "empirical_rejection_rate": 0.005,
+        "R_conditional": 0.005,
+        "R_admissible": 0.005,
+        "R_global": 0.005,
+        "R_failure": 0.0,
+        "protocol_failure_rate": 0.0,
+        "nominal_alpha": 0.01,
+        "wilson_95_lower": 0.0008831459893662054,
+        "wilson_95_upper": 0.02777439986977148,
+        "wilson_95_R_conditional": [
+          0.0008831459893662054,
+          0.02777439986977148
+        ],
+        "wilson_95_R_admissible": [
+          0.0008831459893662054,
+          0.02777439986977148
+        ],
+        "wilson_95_R_global": [
+          0.0008831459893662054,
+          0.02777439986977148
+        ],
+        "wilson_95_R_failure": [
+          0.0,
+          0.018846005918320894
+        ]
+      },
+      "0.03": {
+        "n_seeds_requested": 200,
+        "n_seeds_valid": 200,
+        "n_seeds_failed": 0,
+        "n_alpha_admissible": 200,
+        "alpha_admissible_fraction": 1.0,
+        "n_rejected": 8,
+        "n_rejected_admissible": 8,
+        "empirical_rejection_rate": 0.04,
+        "R_conditional": 0.04,
+        "R_admissible": 0.04,
+        "R_global": 0.04,
+        "R_failure": 0.0,
+        "protocol_failure_rate": 0.0,
+        "nominal_alpha": 0.03,
+        "wilson_95_lower": 0.02040538715065641,
+        "wilson_95_upper": 0.07693293829419882,
+        "wilson_95_R_conditional": [
+          0.02040538715065641,
+          0.07693293829419882
+        ],
+        "wilson_95_R_admissible": [
+          0.02040538715065641,
+          0.07693293829419882
+        ],
+        "wilson_95_R_global": [
+          0.02040538715065641,
+          0.07693293829419882
+        ],
+        "wilson_95_R_failure": [
+          0.0,
+          0.018846005918320894
+        ]
+      },
+      "0.05": {
+        "n_seeds_requested": 200,
+        "n_seeds_valid": 200,
+        "n_seeds_failed": 0,
+        "n_alpha_admissible": 200,
+        "alpha_admissible_fraction": 1.0,
+        "n_rejected": 14,
+        "n_rejected_admissible": 14,
+        "empirical_rejection_rate": 0.07,
+        "R_conditional": 0.07,
+        "R_admissible": 0.07,
+        "R_global": 0.07,
+        "R_failure": 0.0,
+        "protocol_failure_rate": 0.0,
+        "nominal_alpha": 0.05,
+        "wilson_95_lower": 0.04215178292291873,
+        "wilson_95_upper": 0.11405578216683726,
+        "wilson_95_R_conditional": [
+          0.04215178292291873,
+          0.11405578216683726
+        ],
+        "wilson_95_R_admissible": [
+          0.04215178292291873,
+          0.11405578216683726
+        ],
+        "wilson_95_R_global": [
+          0.04215178292291873,
+          0.11405578216683726
+        ],
+        "wilson_95_R_failure": [
+          0.0,
+          0.018846005918320894
+        ]
+      }
+    }
+  },
+  "split_rates": {
+    "white_noise": {
+      "pilot_seeds_0_24": {
+        "n_requested": 25,
+        "n_valid": 25,
+        "n_failed": 0,
+        "rejections": {
+          "0.01": 0,
+          "0.03": 2,
+          "0.05": 3
+        },
+        "drivers_at_alpha_0.05": [
+          "MFDFASpectrum",
+          "PermutationEntropy",
+          "Autocorr1"
+        ]
+      },
+      "confirmatory_seeds_25_199": {
+        "n_requested": 175,
+        "n_valid": 175,
+        "n_failed": 0,
+        "rejections": {
+          "0.01": 1,
+          "0.03": 4,
+          "0.05": 5
+        },
+        "drivers_at_alpha_0.05": [
+          "Danco",
+          "MFDFASpectrum",
+          "Danco",
+          "PermutationEntropy",
+          "PermutationEntropy"
+        ]
+      },
+      "all_seeds_0_199": {
+        "n_requested": 200,
+        "n_valid": 200,
+        "n_failed": 0,
+        "rejections": {
+          "0.01": 1,
+          "0.03": 6,
+          "0.05": 8
+        },
+        "drivers_at_alpha_0.05": [
+          "MFDFASpectrum",
+          "PermutationEntropy",
+          "Autocorr1",
+          "Danco",
+          "MFDFASpectrum",
+          "Danco",
+          "PermutationEntropy",
+          "PermutationEntropy"
+        ]
+      }
+    },
+    "ar1_085": {
+      "pilot_seeds_0_24": {
+        "n_requested": 25,
+        "n_valid": 25,
+        "n_failed": 0,
+        "rejections": {
+          "0.01": 1,
+          "0.03": 2,
+          "0.05": 3
+        },
+        "drivers_at_alpha_0.05": [
+          "Katz",
+          "Katz",
+          "Katz"
+        ]
+      },
+      "confirmatory_seeds_25_199": {
+        "n_requested": 175,
+        "n_valid": 175,
+        "n_failed": 0,
+        "rejections": {
+          "0.01": 15,
+          "0.03": 16,
+          "0.05": 22
+        },
+        "drivers_at_alpha_0.05": [
+          "Danco",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Danco",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Danco",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz"
+        ]
+      },
+      "all_seeds_0_199": {
+        "n_requested": 200,
+        "n_valid": 200,
+        "n_failed": 0,
+        "rejections": {
+          "0.01": 16,
+          "0.03": 18,
+          "0.05": 25
+        },
+        "drivers_at_alpha_0.05": [
+          "Katz",
+          "Katz",
+          "Katz",
+          "Danco",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Danco",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Danco",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz"
+        ]
+      }
+    },
+    "ar2_osc": {
+      "pilot_seeds_0_24": {
+        "n_requested": 25,
+        "n_valid": 25,
+        "n_failed": 0,
+        "rejections": {
+          "0.01": 2,
+          "0.03": 4,
+          "0.05": 5
+        },
+        "drivers_at_alpha_0.05": [
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz"
+        ]
+      },
+      "confirmatory_seeds_25_199": {
+        "n_requested": 175,
+        "n_valid": 175,
+        "n_failed": 0,
+        "rejections": {
+          "0.01": 11,
+          "0.03": 17,
+          "0.05": 23
+        },
+        "drivers_at_alpha_0.05": [
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "MFA",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz"
+        ]
+      },
+      "all_seeds_0_199": {
+        "n_requested": 200,
+        "n_valid": 200,
+        "n_failed": 0,
+        "rejections": {
+          "0.01": 13,
+          "0.03": 21,
+          "0.05": 28
+        },
+        "drivers_at_alpha_0.05": [
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "MFA",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz",
+          "Katz"
+        ]
+      }
+    },
+    "arma11": {
+      "pilot_seeds_0_24": {
+        "n_requested": 25,
+        "n_valid": 25,
+        "n_failed": 0,
+        "rejections": {
+          "0.01": 0,
+          "0.03": 0,
+          "0.05": 0
+        },
+        "drivers_at_alpha_0.05": []
+      },
+      "confirmatory_seeds_25_199": {
+        "n_requested": 175,
+        "n_valid": 175,
+        "n_failed": 0,
+        "rejections": {
+          "0.01": 1,
+          "0.03": 8,
+          "0.05": 14
+        },
+        "drivers_at_alpha_0.05": [
+          "Katz",
+          "Katz",
+          "PCA_Participation",
+          "Katz",
+          "Katz",
+          "PCA_Participation",
+          "PCA_Participation",
+          "Autocorr1",
+          "Katz",
+          "Katz",
+          "MFDFASpectrum",
+          "Katz",
+          "Katz",
+          "Katz"
+        ]
+      },
+      "all_seeds_0_199": {
+        "n_requested": 200,
+        "n_valid": 200,
+        "n_failed": 0,
+        "rejections": {
+          "0.01": 1,
+          "0.03": 8,
+          "0.05": 14
+        },
+        "drivers_at_alpha_0.05": [
+          "Katz",
+          "Katz",
+          "PCA_Participation",
+          "Katz",
+          "Katz",
+          "PCA_Participation",
+          "PCA_Participation",
+          "Autocorr1",
+          "Katz",
+          "Katz",
+          "MFDFASpectrum",
+          "Katz",
+          "Katz",
+          "Katz"
+        ]
+      }
+    }
+  }
+}
