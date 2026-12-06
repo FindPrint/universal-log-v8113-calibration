@@ -241,9 +241,9 @@ reste S_reorg collective en support commun.
   terminé 2026-12-06T20:40:42Z, conclusion success.
   https://github.com/FindPrint/universal-log-v8113-calibration/actions/runs/47675355076
 - Jobs (tous completed/success, aucun échec technique) :
-  H2a 146163773056, 16:49:23Z–18:23:25Z ; H1 146163773020,
+  H2a 146163773271, 16:49:23Z–18:23:25Z ; H1 146163773214,
   16:49:24Z–18:51:18Z ; H2 146163772969, 16:49:23Z–19:25:26Z ;
-  H0 146163773006, 16:49:23Z–19:39:41Z ; H2b 146163773075,
+  H0 146163773194, 16:49:23Z–19:39:41Z ; H2b 146163773286,
   16:49:24Z–20:40:41Z (2026-12-06, UTC).
 - Monolithe gelé `UNIVERSAL_LOG_v8.11.3_agents_monolith.py`, SHA-256
   `67cf9b4d17271b11cda32de00a67a9b975657a82f1ea22faf17b2197c77cacda`,
